@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Album</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fceabb, #f8b500);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 2.5rem;
+      color: #6b3e26;
+      text-shadow: 1px 1px 0 #fff;
+    }
+
+    .album {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 15px;
+      max-width: 100px;
+      width: 50%;
+    }
+
+    .photo-card {
+      background: #fff8dc;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-card:hover {
+      transform: scale(1.05);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid #f8b500;
+    }
+
+    .caption {
+      padding: 15px;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #6b3e26;
+    }
+
+    .letter {
+      max-width: 800px;
+      margin: 20px;
+      padding: 20px;
+      background-color: #fff3cd;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      color: #6b3e26;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 1rem;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday to You! 🎂</h1>
+
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-sunny.mp3" type="audio/mp3">
+    Your browser does not support the audio element.
+  </audio>
+
+  <div class="album">
+    <div class="photo-card">
+      <img src="1.jpeg" alt="Memory 1">
+      <div class="caption">The first special memory 🎈</div>
+    </div>
+    <div class="photo-card">
+      <img src="2.jpeg" alt="Memory 2">
+      <div class="caption">Smile like sunshine ☀️</div>
+    </div>
+    <div class="photo-card">
+      <img src="3.jpeg" alt="Memory 3">
+      <div class="caption">Unforgettable moment ❤️</div>
+    </div>
+    <div class="photo-card">
+      <img src="4.jpeg" alt="Memory 4">
+      <div class="caption">Cheers to more fun 🍰</div>
+    </div>
+    <div class="photo-card">
+      <img src="5.jpeg" alt="Memory 5">
+      <div class="caption">Love and laughter always 💖</div>
+    </div>
+  </div>
+
+  <!-- Letter -->
+  <div class="letter">
+    Dearest Birthday Star,<br><br>
+    On this special day, I just want to say how grateful I am for every moment we’ve shared. Your smile brightens every room and your heart brings joy to everyone around you. May this new chapter of your life be filled with laughter, love, and countless adventures. You deserve the world and more! 💕<br><br
+    Happy Birthday! 🎁🎊<br>
+    With all my love,
+    <br><strong>— Your Biggest Fan 💌</strong>
+  </div>
+
+  <div class="footer">Made with ❤️ just for your special day</div>
+</body>
+</html>
